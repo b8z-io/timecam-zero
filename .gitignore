@@ -1,0 +1,4 @@
+ndi-sdk/
+*.ppm
+/test/
+timecam-zero
